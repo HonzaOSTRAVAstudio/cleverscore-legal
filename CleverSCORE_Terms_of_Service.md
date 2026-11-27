@@ -1,9 +1,19 @@
+<!--
+FILE: CleverSCORE_Terms_of_Service.v1.1.0.md.txt
+PATH: cleverscore-legal/CleverSCORE_Terms_of_Service.md (GitHub Pages)
+SCRIPT VERSION: 1.0.0 → 1.1.0 (Dobrovolné příspěvky přes Google Play)
+DATE: 2026-11-27 11:15
+DESC: UPDATE 1.1.0 (z 1.0.0) – Nový bod 5 „Dobrovolné příspěvky“ (dobrovolnost, nic neodemyká,
+      ceny a daně určuje Google Play, vrácení peněz dle pravidel Google Play). Původní body
+      5–7 posunuty na 6–8. Bod 2 – upřesněno, že bez reálných peněz je Kniha dluhů.
+      Datum aktualizace 27.11.2026.
+-->
 *🇨🇿 [Česká verze níže / Czech version below]*
 *🇬🇧 [English version]*
 
 # **Terms of Service**
 
-**Last Updated:** [17.11.2026]
+**Last Updated:** [27.11.2026]
 
 By downloading or using the CleverSCORE Table TENNIS application (hereinafter referred to as the "App"), you agree to these Terms of Service. If you do not agree to them, please do not use the App.
 
@@ -15,7 +25,7 @@ The App is provided "as is", without any warranties of any kind. The App develop
 
 *   Loss of data, history, or settings due to uninstallation, device damage, or software errors. We recommend regularly using the built-in "Database Backup" feature.
 *   Any arguments or disputes between players arising from calculated scores or accidental screen touches.
-*   Financial loss. The built-in betting module ("Debt Book") serves solely as an informational notebook for friendly purposes. The App does not process real money transfers and does not encourage gambling.
+*   Financial loss. The built-in betting module ("Debt Book") serves solely as an informational notebook for friendly purposes. The Debt Book does not process real money transfers and does not encourage gambling. Voluntary contributions to the developer are handled separately via Google Play (see section 5).
 *   Interruptions, quality or availability of the live stream, which depend on your internet connection and on the YouTube service, and for mobile data charges caused by streaming.
 
 **3. User Content**
@@ -30,16 +40,24 @@ When you use the live streaming feature:
 *   The visibility of the stream (public / unlisted / private) and its recording are set by you in YouTube Studio.
 *   The App is not affiliated with, endorsed or sponsored by YouTube or Google. YouTube is a trademark of Google LLC.
 
-**5. Restrictions on Use**
+**5. Voluntary Contributions**
+On the "Support Development" screen you can send the developer a voluntary contribution via Google Play:
+
+*   A contribution is completely voluntary. It supports the further development of the App and does not unlock any features, content or advantages.
+*   Prices, currency and taxes (VAT) are determined and displayed by Google Play according to your country before payment.
+*   The payment is processed by Google Play and is governed by the Google Play Terms of Service (https://play.google.com/about/play-terms/). Refunds are handled according to Google Play's refund policies (https://support.google.com/googleplay/answer/2479637).
+*   A separate premium version of the App is being prepared; contributions are not a purchase of it.
+
+**6. Restrictions on Use**
 The user agrees not to:
 
 *   Reverse engineer, decompile, or otherwise interfere with the App's source code.
 *   Use the App for any unlawful, fraudulent, or malicious purposes, including streaming content that violates the rights of others.
 
-**6. Intellectual Property Rights**
+**7. Intellectual Property Rights**
 The design, code, logos, trademarks, and unique features of the App (e.g., the Glass Neon UI system, element interconnections) are the intellectual property of the developer. The App uses open-source libraries listed in the App (About → Open Source Licenses) under their respective licenses.
 
-**7. Contact**
+**8. Contact**
 In case of any questions or bug reports, you can contact us via the "Support" section directly in the App or at the email:
 **[support.HonzaOSTRAVAstudio@gmail.com](mailto:support.HonzaOSTRAVAstudio@gmail.com)**
 
@@ -47,7 +65,7 @@ In case of any questions or bug reports, you can contact us via the "Support" se
 
 # Podmínky používání (Terms of Service)
 
-**Poslední aktualizace:** [17.11.2026]
+**Poslední aktualizace:** [27.11.2026]
 
 Stažením nebo používáním aplikace **CleverSCORE Table TENNIS** (dále jen "Aplikace") souhlasíte s těmito Podmínkami používání. Pokud s nimi nesouhlasíte, Aplikaci prosím nepoužívejte.
 
@@ -59,7 +77,7 @@ Aplikace je poskytována "tak, jak je" (as is), bez jakýchkoliv záruk.
 Vývojář Aplikace nenese odpovědnost za:
 * Ztrátu dat, historie nebo nastavení v důsledku odinstalace, poškození zařízení nebo chyby softwaru. Doporučujeme pravidelně využívat zabudovanou funkci "Záloha databáze".
 * Případné hádky nebo spory mezi hráči vzniklé na základě vypočítaného skóre nebo chybného dotyku obrazovky.
-* Ztrátu financí. Zabudovaný sázkový modul ("Kniha dluhů") slouží pouze jako orientační zápisník pro přátelské účely. Aplikace neprovádí reálné převody peněz a nenabádá k hazardnímu hraní.
+* Ztrátu financí. Zabudovaný sázkový modul ("Kniha dluhů") slouží pouze jako orientační zápisník pro přátelské účely. Kniha dluhů neprovádí reálné převody peněz a nenabádá k hazardnímu hraní. Dobrovolné příspěvky vývojáři probíhají samostatně přes Google Play (viz bod 5).
 * Výpadky, kvalitu nebo dostupnost živého vysílání, které závisí na vašem internetovém připojení a na službě YouTube, ani za poplatky za mobilní data spotřebovaná vysíláním.
 
 ## 3. Uživatelský obsah
@@ -73,14 +91,21 @@ Pokud používáte funkci živého vysílání:
 * Viditelnost vysílání (veřejné / neveřejné / soukromé) a jeho ukládání si nastavujete sami v YouTube Studiu.
 * Aplikace není nijak spojena se společnostmi YouTube ani Google, ani jimi není podporována či sponzorována. YouTube je ochranná známka společnosti Google LLC.
 
-## 5. Omezení použití
+## 5. Dobrovolné příspěvky
+Na obrazovce „Podpořte vývoj“ můžete vývojáři poslat dobrovolný příspěvek přes Google Play:
+* Příspěvek je zcela dobrovolný. Podporuje další vývoj Aplikace a neodemyká žádné funkce, obsah ani výhody.
+* Ceny, měnu a daně (DPH) určuje a před platbou zobrazuje Google Play podle vaší země.
+* Platbu zpracovává Google Play a řídí se Smluvními podmínkami služby Google Play (https://play.google.com/about/play-terms/). Vrácení peněz se řídí pravidly Google Play pro vracení peněz (https://support.google.com/googleplay/answer/2479637).
+* Samostatnou prémiovou verzi Aplikace připravujeme; příspěvek není jejím nákupem.
+
+## 6. Omezení použití
 Uživatel se zavazuje, že nebude:
 * Zpětně analyzovat (reverse engineering), dekompilovat nebo jinak zasahovat do zdrojového kódu Aplikace.
 * Používat Aplikaci k jakýmkoliv nezákonným, podvodným nebo škodlivým účelům, včetně vysílání obsahu, který porušuje práva jiných osob.
 
-## 6. Práva duševního vlastnictví
+## 7. Práva duševního vlastnictví
 Design, kód, loga, ochranné známky a unikátní funkce Aplikace (např. systém Glass Neon UI, propojení prvků) jsou duševním vlastnictvím vývojáře. Aplikace využívá open-source knihovny uvedené přímo v Aplikaci (O aplikaci → Open Source licence) podle jejich příslušných licencí.
 
-## 7. Kontakt
+## 8. Kontakt
 V případě dotazů nebo hlášení chyb nás můžete kontaktovat přes sekci "Podpora" přímo v Aplikaci nebo na e-mailu:
 **[support.HonzaOSTRAVAstudio@gmail.com](mailto:support.HonzaOSTRAVAstudio@gmail.com)**
