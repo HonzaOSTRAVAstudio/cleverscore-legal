@@ -1,9 +1,19 @@
+<!--
+FILE: CleverSCORE_Privacy_Policy.v1.1.0.md.txt
+PATH: cleverscore-legal/CleverSCORE_Privacy_Policy.md (GitHub Pages)
+SCRIPT VERSION: 1.0.0 → 1.1.0 (Dobrovolné příspěvky přes Google Play)
+DATE: 2026-11-27 11:15
+DESC: UPDATE 1.1.0 (z 1.0.0) – Bod 5 rozšířen o dobrovolné příspěvky přes Google Play
+      (platby zpracovává jen Google, aplikace nevidí platební údaje, vzkaz jen přes e-mail
+      uživatele). Bod 4 – zmínka o vzkazu po příspěvku. Bod 7 – mazání vzkazů po příspěvku.
+      Datum aktualizace 27.11.2026. Číslování bodů beze změny (bod 7 = smazání dat).
+-->
 *🇨🇿 [Česká verze níže / Czech version below]*
 *🇬🇧 [English version]*
 
 # Privacy Policy
 
-**Last Updated:** [17.11.2026]
+**Last Updated:** [27.11.2026]
 
 This Privacy Policy explains how the CleverSCORE Table TENNIS application (hereinafter referred to as the "App") collects, uses, and protects your information.
 
@@ -38,8 +48,17 @@ The App does not share, sell, or rent any of your data to third parties. Any sha
 
 When generating a Bug Report, the App compiles a text containing technical data about the device, the app settings and any error (including a summary of the live stream settings such as quality or whether a stream key is saved – YES/NO; never the stream key itself). This report is sent only if you manually confirm and send it via your email client.
 
-**5. Debt and Finance System**
-The App contains a "Debt Book" module and allows saving players' IBAN / bank codes. This module serves exclusively as a local text notebook. The App does not have access to your bank account and does not process any real financial transactions.
+The same applies to an optional message after a voluntary contribution (see section 5): the App only opens your own email app with the pre-filled text, and the message is sent only if you send it yourself.
+
+**5. Finance, Debt Book and Contributions**
+The App contains a "Debt Book" module and allows saving players' IBAN / bank codes. This module serves exclusively as a local text notebook. The App does not have access to your bank account and the Debt Book does not process any real financial transactions.
+
+**Voluntary contributions (Google Play):** On the "Support Development" screen you can send the developer a voluntary contribution. Payments are made exclusively through the Google Play billing system:
+
+*   The payment is processed solely by Google. The App never has access to your card number or any other payment details.
+*   The App does not store or send any information about your purchases anywhere. It only asks Google Play to confirm the completed contribution.
+*   Google provides the developer only with the order information necessary for accounting and refunds (e.g., order number, product, price and country). The processing of payments is governed by the Google Payments Privacy Notice (https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice) and Google's Privacy Policy (https://policies.google.com/privacy).
+*   **Message to the developer (optional):** After a contribution you can send the developer a message. The App only opens your own email app with the pre-filled text; the message is sent only after you send it yourself. Your email address is used solely to reply to you.
 
 **6. Children**
 The App is not directed at children. If you film or stream other people – especially minors – please make sure you have their consent (or the consent of their parents).
@@ -49,7 +68,8 @@ The App does not have user accounts, so there is no account to delete. How to de
 
 *   **Data in the App** (players, photos, match history, debt book, settings, videos, stream key, channel name): stored only on your device. Delete them in the App (Settings → Data Management; the stream key in the live streaming settings) or by uninstalling the App. They are deleted immediately and completely – the developer has no copy.
 *   **Live streams on YouTube:** stored by YouTube in your channel. Delete them yourself in YouTube Studio (Content → Live). YouTube's own rules apply.
-*   **Bug reports you sent by email:** send a request to **support.HonzaOSTRAVAstudio@gmail.com** (from the same email address). The reports will be deleted within 30 days. Bug reports are otherwise kept for a maximum of 12 months and then deleted.
+*   **Bug reports and messages you sent by email** (including messages after a contribution): send a request to **support.HonzaOSTRAVAstudio@gmail.com** (from the same email address). They will be deleted within 30 days. Otherwise they are kept for a maximum of 12 months and then deleted.
+*   **Contribution records:** payment records are kept by Google Play under its own rules. The developer keeps only the order information required by accounting and tax law.
 
 **8. Policy Changes**
 We reserve the right to modify this Privacy Policy. All changes will be posted on this page with an updated date.
@@ -62,7 +82,7 @@ If you have any questions regarding this policy, please contact us at:
 
 # Zásady ochrany osobních údajů (Privacy Policy)
 
-**Poslední aktualizace:** [17.11.2026]
+**Poslední aktualizace:** [27.11.2026]
 
 Tyto zásady ochrany osobních údajů vysvětlují, jak aplikace **CleverSCORE Table TENNIS** (dále jen "Aplikace") shromažďuje, používá a chrání vaše údaje.
 
@@ -97,8 +117,17 @@ Aplikace nesdílí, neprodává ani nepronajímá žádná vaše data třetím s
 
 Při generování chybových hlášení (Bug Report) aplikace sestaví text obsahující technické údaje o zařízení, nastavení aplikace a případné chybě (včetně přehledu nastavení živého vysílání, např. kvalita nebo zda je uložen stream klíč – ANO/NE; nikdy samotný stream klíč). Toto hlášení je odesláno pouze v případě, že jej sami potvrdíte a odešlete prostřednictvím vašeho e-mailového klienta.
 
-## 5. Systém dluhů a financí
-Aplikace obsahuje modul "Kniha dluhů" a umožňuje uložení IBAN / bankovních kódů hráčů. Tento modul slouží výhradně jako *lokální textový záznamník*. Aplikace **nemá** přístup k vašemu bankovnímu účtu a neprovádí žádné reálné finanční transakce.
+Totéž platí pro volitelný vzkaz po dobrovolném příspěvku (viz bod 5): Aplikace pouze otevře vaši vlastní e-mailovou aplikaci s předvyplněným textem a vzkaz se odešle jen tehdy, když jej sami odešlete.
+
+## 5. Finance, kniha dluhů a příspěvky
+Aplikace obsahuje modul "Kniha dluhů" a umožňuje uložení IBAN / bankovních kódů hráčů. Tento modul slouží výhradně jako *lokální textový záznamník*. Aplikace **nemá** přístup k vašemu bankovnímu účtu a Kniha dluhů neprovádí žádné reálné finanční transakce.
+
+**Dobrovolné příspěvky (Google Play):** Na obrazovce „Podpořte vývoj“ můžete vývojáři poslat dobrovolný příspěvek. Platby probíhají výhradně přes platební systém Google Play:
+
+* Platbu zpracovává pouze společnost Google. Aplikace nikdy nemá přístup k číslu vaší karty ani k jiným platebním údajům.
+* Aplikace žádné údaje o vašich nákupech neukládá ani nikam neodesílá. Pouze požádá Google Play o potvrzení dokončeného příspěvku.
+* Google předává vývojáři jen údaje o objednávce nutné pro účetnictví a vrácení peněz (např. číslo objednávky, produkt, cenu a zemi). Zpracování plateb se řídí Oznámením o ochraně soukromí služby Google Payments (https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice) a Zásadami ochrany soukromí společnosti Google (https://policies.google.com/privacy).
+* **Vzkaz vývojáři (volitelný):** Po příspěvku můžete vývojáři poslat vzkaz. Aplikace pouze otevře vaši vlastní e-mailovou aplikaci s předvyplněným textem; vzkaz se odešle až poté, co jej sami odešlete. Vaši e-mailovou adresu použijeme výhradně k odpovědi.
 
 ## 6. Děti
 Aplikace není určena dětem. Pokud natáčíte nebo vysíláte jiné osoby – zejména nezletilé – ujistěte se prosím, že máte jejich souhlas (nebo souhlas jejich rodičů).
@@ -108,7 +137,8 @@ Aplikace nemá uživatelské účty, takže není co rušit. Jak smazat vaše da
 
 * **Data v Aplikaci** (hráči, fotografie, historie zápasů, kniha dluhů, nastavení, videa, stream klíč, název kanálu): jsou uložena pouze ve vašem zařízení. Smažete je v Aplikaci (Nastavení → Správa dat; stream klíč v nastavení živého vysílání) nebo odinstalováním Aplikace. Smažou se okamžitě a úplně – vývojář nemá žádnou kopii.
 * **Živá vysílání na YouTube:** ukládá je YouTube ve vašem kanálu. Smažete je sami v YouTube Studiu (Obsah → Živě). Platí pravidla YouTube.
-* **Hlášení chyb odeslaná e-mailem:** pošlete žádost na **support.HonzaOSTRAVAstudio@gmail.com** (ze stejné e-mailové adresy). Hlášení smažeme do 30 dnů. Jinak se hlášení chyb uchovávají nejdéle 12 měsíců a poté se mažou.
+* **Hlášení chyb a vzkazy odeslané e-mailem** (včetně vzkazů po příspěvku): pošlete žádost na **support.HonzaOSTRAVAstudio@gmail.com** (ze stejné e-mailové adresy). Smažeme je do 30 dnů. Jinak se uchovávají nejdéle 12 měsíců a poté se mažou.
+* **Záznamy o příspěvcích:** záznamy o platbách uchovává Google Play podle vlastních pravidel. Vývojář si ponechává jen údaje o objednávkách, které vyžadují účetní a daňové předpisy.
 
 ## 8. Změny zásad
 Vyhrazujeme si právo tyto Zásady ochrany osobních údajů upravovat. Všechny změny budou zveřejněny na této stránce s aktualizovaným datem.
